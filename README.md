@@ -1,21 +1,13 @@
-# Tricky Madness Radiant Falls
+# Tricky Madness — Radiant Falls
 
-Say here what your mod does, in a few sentences, for players. This file is your mod's page on
-[projavalanche.com/mods](https://projavalanche.com/mods/): a page with about 100 words or a gallery picture also
-appears in search engines.
+Experimental Radiant Falls map conversion by LR1290 for Project Avalanche / SSX (2012). R224 contains custom geometry, textures and a skybox and declares Race, Trick and Freeride modes. Rendering, collision, finish behavior and compatibility require live testing.
 
-Right now it holds the template's example: Elise's first board painted with neon green stripes.
+## Installation
 
-## Install
+Once the release is available, download `tricky_madness_r196_dual_maps-0.224.0.zip` from [Releases](https://github.com/LR1290/Tricky-Madness-Radiant-Falls/releases) and install it in the launcher's CONTENT > Mods. Requires a compatible Project Avalanche installation and your own game data.
 
-1. Download `tricky-madness-radiant-falls-<version>.zip` from the [latest release](https://github.com/LR1290/Tricky-Madness-Radiant-Falls/releases/latest).
-2. In the Project Avalanche launcher, open **CONTENT**, then **Mods**, and choose **Install .zip…**.
-3. Start the game. The mod is switched on and loads at the start.
+## Publication status
 
-## What it changes
+Repository prepared; the actual package and screenshots are pending upload. The official template example is not a release of this map. Third-party assets remain subject to their respective rights; distribution requires permission from their rights holders.
 
-- Replaces the texture of Elise's first board.
-
-## Licence
-
-MIT, see [LICENSE](LICENSE). Questions and bugs: [open an issue](https://github.com/LR1290/Tricky-Madness-Radiant-Falls/issues).
+Unofficial community conversion, not affiliated with EA or Project Avalanche.
