@@ -1,3 +1,9 @@
 format = 1
 summary = "Experimental Radiant Falls map conversion with custom geometry, textures and skybox."
 categories = ["fun", "overhaul"]
+
+[gallery]
+icon = "media/icon.png"
+images = [
+  { file = "media/screenshot.jpg", caption = "Radiant Falls forest section (author screenshot; experimental build)." },
+]
